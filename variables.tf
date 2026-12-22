@@ -35,12 +35,6 @@ variable "price_class" {
   }
 }
 
-variable "cloudfront_minimum_protocol_version" {
-  description = "Minimum viewer TLS version supported by CloudFront."
-  type        = string
-  default     = "TLSv1.2_2021"
-}
-
 variable "content_path" {
   description = "Path to the static site content directory, relative to this Terraform root."
   type        = string

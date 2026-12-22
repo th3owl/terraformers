@@ -146,7 +146,6 @@ resource "aws_cloudfront_distribution" "site" {
 
   viewer_certificate {
     cloudfront_default_certificate = true
-    minimum_protocol_version       = var.cloudfront_minimum_protocol_version
   }
 
   lifecycle {
